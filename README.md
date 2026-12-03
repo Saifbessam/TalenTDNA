@@ -2,9 +2,13 @@
 
 **Hire for potential. Develop for performance.**
 
-![Status](https://img.shields.io/badge/status-planning-blue) ![Documentation](https://img.shields.io/badge/documentation-first-0d9488)
+![Status](https://img.shields.io/badge/status-prototype%20v0.1-teal) ![Documentation](https://img.shields.io/badge/documentation-first-0d9488)
 
 TalentDNA is a proposed AI-powered internship accelerator combining company-specific knowledge retrieval, contextual mentorship, evidence-based task evaluation and human review.
+
+## Try the prototype
+
+Open [prototype/index.html](prototype/index.html) on GitHub, download the raw file and double-click it in a browser. No packages, API key or account required. See the [demo guide](prototype/README.md), [architecture](docs/prototype/architecture.md) and [test record](docs/prototype/testing.md).
 
 ## Proposed workflow
 
@@ -22,7 +26,8 @@ flowchart LR
 ## Roadmap
 
 - [x] Technical proposal drafted
-- [ ] Website prototype
+- [x] Interactive website prototype v0.1
+- [ ] Stakeholder review and hosted preview
 - [ ] Technical audit and architecture
 - [ ] Implementation and testing
 
