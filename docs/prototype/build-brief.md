@@ -1,7 +1,7 @@
 # Prototype v0.1 — Build specification
 
 Date: 2026-12-03
-Status: build brief prepared; implementation and deployment not verified.
+Status: prototype v0.1 implemented and browser-tested; hosted deployment not verified.
 
 ## Experience
 Responsive English SaaS prototype for TalentDNA. Mock intern and manager registration with name, email, optional nationality, company, department and internship dates. Personalized role dashboards explaining the platform.
@@ -17,4 +17,4 @@ Midnight navy #14243A, deep teal #174E50, mint #40D3B5, soft white #F5F7FA. Pref
 No real authentication, external AI calls, API keys, or personal-data collection. Clearly label simulations. Production authorization and RAG integration are subsequent work.
 
 ## Delivery workflow
-Coder builder brief prepared. Owner must initiate the external build. Export generated source, inspect dependencies, test both roles and mobile layout, document setup and architecture, then commit reviewed implementation. Record actual test results and deployment URL only after verification.
+The direct implementation supersedes the external-builder route. See [implementation architecture](architecture.md) and [browser test record](testing.md). The prototype uses standalone HTML, CSS and JavaScript for this first demonstration; React, TypeScript and Vite remain possible future choices. A public hosted URL is not configured or verified.
